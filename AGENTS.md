@@ -8,7 +8,8 @@ This is a hackathon team repo on the **Launchpad**. Read this before changing an
 - Deploy only with `./launchpad deploy` (or the **Run workflow** button). **Never add a `push`
   trigger** to `.github/workflows/deploy.yml`.
 - Don't remove or rename `launchpad`, `.launchpad/`, `AGENTS.md`, or the Deploy workflow.
-- **Logs are public. Never print secrets or personal data.** Use made-up data only.
+- `./launchpad logs` gives you the team scoreboard page. Open it and sign in with a GitHub account
+  that has accepted its DevConnect organization invitation. Keep secrets and personal data out of logs.
 
 ## Planning Center (PCO) data
 
@@ -26,4 +27,3 @@ with an invented church.
 
 Your deployed app runs it too (init set up the Dockerfile).
 
-_The full guide is coming in a later version of the template._
